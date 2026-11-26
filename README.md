@@ -9,15 +9,15 @@ This repository contains my Bash scripting exercises and practical projects as I
 1. Variables
 2. Getting User Input
 3. Comments in Bash
-4. Arrays
-5. Array Slicing
-6. Expressions
-7. For Loops
-8. While Loops
-9. Until Loops
-10. Break and Continue
-11. Functions
-12. Bash Shortcuts
+4. Arrays and Sclicing
+5. Expressions
+6. For Loops
+7. While Loops
+8. Until Loops
+9. Break and Continue
+10. Functions
+11. Bash Shortcuts
+12. Run script
 
 ## 🚀 Mini Projects
 
