@@ -6,19 +6,18 @@ This repository contains my Bash scripting exercises and practical projects as I
 
 ## 🎯 Learning Topics
 
-1. Introduction to Bash Commands
-2. Variables
-3. Getting User Input
-4. Comments in Bash
-5. Arrays
-6. Array Slicing
-7. Expressions
-8. For Loops
-9. While Loops
-10. Until Loops
-11. Break and Continue
-12. Functions
-13. Bash Shortcuts
+1. Variables
+2. Getting User Input
+3. Comments in Bash
+4. Arrays
+5. Array Slicing
+6. Expressions
+7. For Loops
+8. While Loops
+9. Until Loops
+10. Break and Continue
+11. Functions
+12. Bash Shortcuts
 
 ## 🚀 Mini Projects
 
