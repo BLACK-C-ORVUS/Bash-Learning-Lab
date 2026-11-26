@@ -1,21 +1,24 @@
+#!/bin/bash
 # Arrays-slicing
-name=("amir" "hossein" "ali")
+name=("value 1" "value 2" "value 3")
 
-echo ${name[@]} 
+echo ${name[@]} # >> value 1 value 2 value 3 
 
-echo ${name[0]}
-echo ${name[1]}
-echo ${name[2]}
+echo ${name[0]} # >> value 1
+echo ${name[1]} # >> value 2
+echo ${name[2]} # >> value 3
 
-echo ${#name[@]} # print len Array
-echo ${#name[0]} # print len Array[]
+echo ${name[-1]} # >> value 3
+
+echo ${#name[@]} # print len Array >> 3
+echo ${#name[0]} # print len Array[] >> 7
+
 #Slicing
-name=("ami""hossein")
-echo ${name[@]}
 
-alpha=("a""b""c""d""e")
-echo ${alpha:0:5}
-echo ${alpha:1:3}
-echo ${alpha::5}
-echo ${alpha::3}
-echo ${alpha:4}
+letters=("A""B""C""D""E")
+echo ${letters[@]} # >> "A""B""C""D""E"
+echo ${letters:0:5} # >> "A""B""C""D""E"
+echo ${letters:1:3}  # >> "B""C""D"
+echo ${letters::5} # >> "A""B""C""D""E"
+echo ${letters::3} # >> "A""B""C"
+echo ${letters:4} # >> "E"
