@@ -18,6 +18,7 @@ This repository contains my Bash scripting exercises and practical projects as I
 10. Functions
 11. Bash Shortcuts
 12. Run script
+13. Creating Custom Bash Commands
 
 ## 🚀 Mini Projects
 
